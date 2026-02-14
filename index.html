@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Hub - Computer Education</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" style="font-family: 'Outfit', sans-serif !important; font-weight: 700;">
+            <i class="fas fa-desktop"></i> Bright Computer & Library
+        </a>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="library.html">Library</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" class="nav-btn">Start for free</a></li>
+            <li>
+                <div class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Floating Action Buttons -->
+    <a href="https://wa.me/919852007304" class="floating-btn whatsapp-btn" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+919852007304" class="floating-btn call-btn" aria-label="Call Us">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>The future of your<br>career happens here</h1>
+            <p>Whatever your goal—office skills, accounting, or coding—Bright Computer helps you deliver impactful
+                learning, build a smarter future, and scale worldwide.</p>
+            <div class="hero-btns">
+                <a href="#courses" class="cta-btn">Start for free</a>
+                <a href="#courses" class="cta-btn secondary-btn">Explore our plans</a>
+            </div>
+        </div>
+        <!-- Hero Image (Hidden in CSS for this layout, but removed here for cleanliness) -->
+    </header>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <h2 class="section-title">Explore Categories</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <i class="fas fa-code category-icon"></i>
+                <h3>Programming</h3>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-paint-brush category-icon"></i>
+                <h3>Design</h3>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-bullhorn category-icon"></i>
+                <h3>Marketing</h3>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-database category-icon"></i>
+                <h3>Data Science</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Courses Section -->
+    <section id="courses" class="courses">
+        <h2 class="section-title">Our Popular Courses</h2>
+        <div class="course-grid">
+            <!-- Course: MS-Office/DCA -->
+            <a href="course-dca.html" class="course-card" style="text-decoration: none; color: inherit;">
+                <div class="course-image" style="padding: 0; height: 200px; overflow: hidden;">
+                    <img src="assets/images/index-1.jpg" alt="DCA Course"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-content">
+                    <span class="course-tag">Office Tools</span>
+                    <h3 class="course-title">DCA & MS-Office</h3>
+                    <p class="course-desc">Master Word, Excel, PowerPoint. Essential for any office job.</p>
+                </div>
+            </a>
+            <!-- Course: Accounting -->
+            <a href="course-accounting.html" class="course-card" style="text-decoration: none; color: inherit;">
+                <div class="course-image" style="padding: 0; height: 200px; overflow: hidden;">
+                    <img src="assets/images/index-2.jpg" alt="Accounting Course"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-content">
+                    <span class="course-tag">Accounting</span>
+                    <h3 class="course-title">Tally Prime, BusY & Marg</h3>
+                    <p class="course-desc">Complete accounting solution with GST. Become an Accountant.</p>
+                </div>
+            </a>
+            <!-- Course: Web Design -->
+            <a href="course-web-design.html" class="course-card" style="text-decoration: none; color: inherit;">
+                <div class="course-image" style="padding: 0; height: 200px; overflow: hidden;">
+                    <img src="assets/images/thumb-web-design.jpg" alt="Web Design Course"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-content">
+                    <span class="course-tag">Development</span>
+                    <h3 class="course-title">Web Designing</h3>
+                    <p class="course-desc">Learn HTML, CSS, JavaScript and build modern websites.</p>
+                </div>
+            </a>
+            <!-- Course: DTP -->
+            <a href="course-dtp.html" class="course-card" style="text-decoration: none; color: inherit;">
+                <div class="course-image" style="padding: 0; height: 200px; overflow: hidden;">
+                    <img src="assets/images/index-3.jpg" alt="DTP Course"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-content">
+                    <span class="course-tag">Design</span>
+                    <h3 class="course-title">DTP (Desktop Publishing)</h3>
+                    <p class="course-desc">PageMaker, CorelDraw, Photoshop for print media.</p>
+                </div>
+            </a>
+            <!-- Course: ADCA -->
+            <a href="course-adca.html" class="course-card" style="text-decoration: none; color: inherit;">
+                <div class="course-image" style="padding: 0; height: 200px; overflow: hidden;">
+                    <img src="assets/images/index-4.jpg" alt="ADCA Course"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-content">
+                    <span class="course-tag">Diploma</span>
+                    <h3 class="course-title">ADCA & ADFA</h3>
+                    <p class="course-desc">Advanced Diploma in Computer Applications and Financial Accounting.</p>
+                </div>
+            </a>
+            <!-- Course: English -->
+            <a href="course-english.html" class="course-card" style="text-decoration: none; color: inherit;">
+                <div class="course-image" style="padding: 0; height: 200px; overflow: hidden;">
+                    <img src="assets/images/index-5.jpg" alt="English Course"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="course-content">
+                    <span class="course-tag">Language</span>
+                    <h3 class="course-title">Spoken English</h3>
+                    <p class="course-desc">Basic to Advanced English Speaking & 11th/12th Grade English.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Library Facilities Section -->
+    <section class="library-section" style="background: var(--surface-color); position: relative; overflow: hidden;">
+        <div class="library-container">
+            <!-- Creative Image Side -->
+            <div class="library-image-wrapper">
+                <div class="blob-shape"></div>
+                <img src="assets/images/index-hero-student.jpg" alt="Modern Library" class="library-img">
+                <div class="floating-badge">
+                    <i class="fas fa-book-reader"></i>
+                    <span>Silent Zone</span>
+                </div>
+            </div>
+
+            <!-- Content Side -->
+            <div class="library-content">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">World-Class Library Facilities
+                </h2>
+                <div class="library-features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-volume-mute"></i>
+                        <div>
+                            <h4>Peaceful Environment</h4>
+                            <p>Perfect for focused study.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>Separate Zones</h4>
+                            <p>For Boys & Girls.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-wifi"></i>
+                        <div>
+                            <h4>Free WiFi Zone</h4>
+                            <p>High-speed internet access.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-snowflake"></i>
+                        <div>
+                            <h4>AC Facility</h4>
+                            <p>Comfortable AC & Non-AC rooms.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-video"></i>
+                        <div>
+                            <h4>CCTV & Parking</h4>
+                            <p>Secure parking with surveillance.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-newspaper"></i>
+                        <div>
+                            <h4>Daily Newspaper</h4>
+                            <p>Magazines & Newspapers available.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 30px;">
+                    <a href="https://wa.me/919931888226" target="_blank" class="library-fee-badge"
+                        style="text-decoration: none;">
+                        <p
+                            style="font-size: 1.2rem; font-weight: 700; color: var(--accent-color); background: #000; display: inline-block; padding: 10px 25px; border-radius: 50px; margin: 0; transition: transform 0.3s; display: flex; align-items: center; gap: 10px;">
+                            <i class="fab fa-whatsapp" style="font-size: 1.4rem;"></i> Library Fee: Only Rs. 600/-
+                        </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by">
+        <h3>Trusted by Students & Professionals</h3>
+        <div class="trusted-logos">
+            <i class="fab fa-google" title="Google"></i>
+            <i class="fab fa-microsoft" title="Microsoft"></i>
+            <i class="fab fa-amazon" title="Amazon"></i>
+            <i class="fab fa-apple" title="Apple"></i>
+            <i class="fab fa-meta" title="Meta"></i>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3  style="color: aliceblue;">Bright Computer & Library</h3>
+                <p>Empowering students with computer skills and a peaceful study environment. Join us for success.</p>
+            </div>
+            <div class="footer-col">
+                <h3 style="color: aliceblue;">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="library.html">Library</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 style="color: aliceblue;">Contact</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Near Jubba Sahni Park, Madnani Lane, Mithanpura,
+                        Muzaffarpur</li>
+                    <li><i class="fas fa-phone"></i> +91 9852007304, 9155691501</li>
+                    <li><i class="fas fa-envelope"></i> info@brightcomputer.com</li>
+                </ul>
+                <div class="social-links" style="margin-top: 20px;">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bright Computer & Library. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
